@@ -13,7 +13,7 @@ CORS(app)
 app.config["MAX_CONTENT_LENGTH"] = 10 * 1024 * 1024
 
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR.parent / "model" / "brain_tumor_model.keras"
+MODEL_PATH = BASE_DIR / "model" / "brain_tumor_model.keras"
 
 CLASSES = [
     "glioma",
