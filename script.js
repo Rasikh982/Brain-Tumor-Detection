@@ -42,7 +42,7 @@ predictBtn.addEventListener("click", async function () {
 
     try {
         const response = await fetch(
-            "http://127.0.0.1:5000/predict",
+           "https://brain-tumor-detection-production-6a0094a1.up.railway.app/predict",
             {
                 method: "POST",
                 body: formData
