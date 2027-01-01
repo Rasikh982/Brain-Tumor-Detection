@@ -1,6 +1,6 @@
 flask
 flask-cors
-tensorflow
+tensorflow==2.16.2
 numpy==1.26.4
 pillow
 gunicorn
